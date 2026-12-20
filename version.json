@@ -1,8 +1,8 @@
 {
-  "version": "0.1.26",
-  "tag": "v0.1.26",
+  "version": "0.1.27",
+  "tag": "v0.1.27",
   "date": "2026-12-19",
-  "source": "53470a1",
+  "source": "fbf9243",
   "apk": "Tamarack.apk",
   "exe": "Tamarack-Setup.exe"
 }
