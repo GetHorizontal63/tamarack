@@ -14,6 +14,7 @@ Tamarack is the movies-and-TV app for **[Seneca](https://github.com/GetHorizonta
   <a href="https://github.com/GetHorizontal63/tamarack/releases/latest/download/Tamarack-Setup.exe"><b>⬇ Windows</b></a> ·
   <a href="https://github.com/GetHorizontal63/tamarack/releases/latest/download/Tamarack.apk"><b>⬇ Android</b></a> ·
   <a href="https://github.com/GetHorizontal63/tamarack/releases/latest/download/Tamarack-Roku.zip"><b>⬇ Roku</b></a> ·
+  <a href="https://gethorizontal63.github.io/tamarack_demo/"><b>▶ Try the demo</b></a> ·
   <a href="https://github.com/GetHorizontal63/tamarack/releases">All releases</a> ·
   <a href="https://github.com/GetHorizontal63/seneca">Seneca (the server)</a>
 </p>
@@ -47,7 +48,7 @@ Tamarack is the movies-and-TV app for **[Seneca](https://github.com/GetHorizonta
 You need a Seneca server on your network and its address, which looks like **`http://192.168.1.50:8430`**. If you run the server yourself, see [Seneca's quick start](https://github.com/GetHorizontal63/seneca#quick-start); otherwise ask whoever does.
 
 > [!TIP]
-> Nothing to install to try it: open that address in any web browser. That's Tamarack too.
+> No server yet? **[Try the demo](https://gethorizontal63.github.io/tamarack_demo/)** in your browser: the real Tamarack with a sample library. With a server, open its address in any web browser: that's Tamarack too.
 
 | Windows | Android |
 |---|---|
@@ -83,13 +84,15 @@ To use another server later: **Settings → Server → Change server**.
 
 | # | What it is | What it does |
 |:-:|---|---|
-| 1 | **Sections** | Home, Movies, TV Shows, Collections, Live TV and Discover. |
+| 1 | **Sections** | Home, each of your libraries, Collections, Live TV and Discover. |
 | 2 | **Search** | Films, shows, episodes and people, as you type. |
-| 3 | **Your menu** | Your picture: Settings, Administration (administrators) and Sign out. |
+| 3 | **Your menu** | Your picture: Settings, Administration (administrators), Tickets and Sign out. |
 | 4 | **Window buttons** | Minimise, maximise and close. The app has no title bar: drag the header to move the window. Press **Alt** for the menu. |
-| 5 | **Featured** | What you were watching, or the newest arrivals. Click the title for its page; the bars switch between them. |
+| 5 | **Featured** | What you were watching, or the newest arrivals. **Play** starts it, the title opens its page, and the bars switch between them. |
 | 6 | **Continue watching** | Everything you've started, with how far you got. |
 | 7 | **Next up** | The next episode of each show you're watching. |
+
+Rather have it arranged like a video site, or a live-streaming one? **Settings → Appearance** has both, on Windows and in the browser.
 
 ### A show's page
 
@@ -97,10 +100,10 @@ To use another server later: **Settings → Server → Change server**.
 
 | # | | |
 |:-:|---|---|
-| 1 | **Resume** | Carries on with the episode you're on (here, season 1, episode 3). |
+| 1 | **Resume** | Carries on with the episode you're on (here, season 2, episode 4). |
 | 2 | **Watch together** | A room where everyone sees the same moment; play, pause and jumps are shared. |
-| 3 | **Actions** | Mark watched · Favorite · Add to a collection · and for administrators Identify, Pictures, Refresh and Edit details. |
-| 4 | **Seasons** | Each season's episodes. |
+| 3 | **Actions** | Mark watched · Favorite · Add to a collection · Report a problem (the flag) · and for administrators Identify, Pictures, Refresh and Edit details. |
+| 4 | **Seasons** | Choose a season to see its episodes. |
 | 5 | **An episode** | A tick when watched, a bar when part-way through. Click to play. |
 
 A film's page is the same, with its quality (4K, HDR…), sound and subtitles, and a choice of picture quality for this device. Stay on a page and it starts by itself after 15 seconds (**Settings → Playback** turns that off).
@@ -131,11 +134,13 @@ Channels of your own films and shows, round the clock. Time runs across, channel
 
 | # | | |
 |:-:|---|---|
-| 1 | **Your menu** | Settings, Administration and Sign out. |
+| 1 | **Your menu** | Settings, Administration, Tickets and Sign out. |
 | 2 | **Continue watching** | Swipe sideways for more. |
-| 3 | **Tabs** | Home, Movies, TV Shows, Search, Collections and **More** (Live TV, Discover). |
+| 3 | **Tabs** | Home, Movies, TV Shows, Search, Downloads and **More** (Collections, Live TV, Discover). |
 
 **Back** (the button or the gesture) closes whatever is open, then goes back a screen; on the first screen it puts Tamarack in the background. Long-press a poster to select several.
+
+**Downloads** keeps films and episodes on the phone for when there's no connection: press the download button on a page and choose the quality. They're cleared away after 30 days unless you keep them, with reminders first.
 
 ---
 
@@ -152,7 +157,7 @@ Channels of your own films and shows, round the clock. Time runs across, channel
 | **Playing** | **OK** shows the controls (back 10 s, play/pause, forward 30 s, next episode, sound and subtitles). With them hidden: **Left / Right** back 10 s / on 30 s, **Rewind / Fast-forward** a minute, **\*** sound and subtitles. |
 | **Live TV** | **OK** on a programme tunes in. While watching: **Up / Down** change channel, **Left / Right** open the guide, **Back** leaves. |
 | **Music** | A music library opens Holler's player on the TV, with your playlists and liked songs. **Left / Right** skip songs, **Rewind / Fast-forward** move 15 s. Holler on your phone can control it. |
-| **Settings** | A quality cap for a slow connection, subtitles on by default, the next episode playing on its own, and updates. |
+| **Settings** | A quality cap for a slow connection, the default audio language and captions (shared with your other devices), the next episode playing on its own, and updates. |
 
 Your password, picture and Administration are changed in the Windows or Android app, or a browser.
 
