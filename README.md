@@ -23,6 +23,7 @@ Tamarack is the movies-and-TV app for **[Seneca](https://github.com/GetHorizonta
 |---|---|
 | Latest version | see **[Releases](https://github.com/GetHorizontal63/tamarack/releases/latest)**; the links above always get the newest |
 | Needs | a Seneca server on your network, and Windows 10 or 11 (64-bit), Android 7.0 or newer, or a Roku in developer mode |
+| Try it first | **[gethorizontal63.github.io/tamarack_demo](https://gethorizontal63.github.io/tamarack_demo/)**: Tamarack in your browser with a sample library, no server needed |
 | Music | left out on Windows and Android: that's **[Holler](https://github.com/GetHorizontal63/holler)**. In a browser and on Roku, Tamarack has both. |
 
 ---
